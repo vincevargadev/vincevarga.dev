@@ -12,8 +12,8 @@ Follow these rules for every commit in this repository.
 # Local build and deploy
 
 - Build from this checkout with the sibling theme checkout at `../gohugo-theme-vedi`; `go.mod` currently uses a local `replace` directive.
-- Use Hugo 0.147.9 extended (`~/bin/hugo`, first on PATH). Newer Hugo versions reject deprecated config keys and template APIs still used here; do not switch to Homebrew's latest without migrating the site and theme.
-- Dart Sass (`sass`) is required for the SCSS pipeline, and Go 1.24+ is required for Hugo modules.
+- Use the latest Hugo extended (`hugo`, currently 0.173.2 via Homebrew). The site requires Hugo 0.173.2+ and Go 1.27.5+ for Hugo modules.
+- Dart Sass (`sass`) is required for the SCSS pipeline.
 - Deploy with `./release.sh` from this repo. It runs `hugo build --cleanDestinationDir`, backs up the current server deployment, updates the site's Caddy snippet, copies `public/`, and reloads Caddy. Backups are kept to the latest five.
 - The server runs one shared Caddy instance with per-site snippets in `/etc/caddy/conf.d`; never overwrite the main Caddyfile or other sites' snippets.
 - SSH: the deployment key is passphrase-protected. If `ssh-add -l` shows no identity, ask the user to run `ssh-add --apple-use-keychain` for the deployment key in their terminal; agent shells cannot enter passphrases.
