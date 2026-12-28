@@ -2,7 +2,10 @@ module github.com/vincevargadev/vincevarga.dev
 
 go 1.27.5
 
-// To develop locally, uncomment the following line and run `hugo mod get`
-replace github.com/vincevargadev/gohugo-theme-vedi => ../gohugo-theme-vedi
+require github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20261228202948-67dfe2033cce
 
-require github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20250712155233-33ea82cc6c1f
+// For local theme development, uncomment the replace below.
+// Building against the local checkout is the best way to iterate on theme
+// changes before pushing them: Hugo picks up edits immediately.
+// Remember to comment it out again before committing or deploying.
+// replace github.com/vincevargadev/gohugo-theme-vedi => ../gohugo-theme-vedi
