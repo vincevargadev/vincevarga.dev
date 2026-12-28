@@ -12,7 +12,7 @@
 
 ## Cleanup ideas
 
-- [ ] **Clean up the remaining theme identity leftovers from Ed.**
+- [x] **Clean up the remaining theme identity leftovers from Ed.**
   - Update `theme.toml`, `package.json`, `README.md`, and `exampleSite` references still pointing to `gohugo-theme-ed`, `sergeyklay`, and the old Netlify demo.
   - Update `theme.toml`'s `min_version` from `0.121.0` to the actual Hugo requirement (`0.173.2`).
   - Remove stale leftovers such as the root Google site-verification file and outdated exampleSite author/module references.
