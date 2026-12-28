@@ -121,9 +121,9 @@ refLinksErrorLevel = 'WARNING'
 
 [languages]
   [languages.en]
-    languageCode = 'en'
-    languageDirection = 'ltr'
-    languageName = 'English'
+    locale = 'en'
+    direction = 'ltr'
+    label = 'English'
     weight = 1
 
 # For more see https://gohugo.io/content-management/menus/
@@ -313,7 +313,7 @@ refLinksErrorLevel = 'WARNING'
 [module]
   [module.hugoVersion]
     extended = true
-    min = '0.121.0'
+    min = '0.173.2'
   [[module.imports]]
     # Use full path to theme's repository. This is replaced in go.mod for
     # exampleSite to point to the directory above.

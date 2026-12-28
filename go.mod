@@ -1,6 +1,6 @@
 module github.com/vincevargadev/vincevarga.dev
 
-go 1.24
+go 1.27.5
 
 // To develop locally, uncomment the following line and run `hugo mod get`
 replace github.com/vincevargadev/gohugo-theme-vedi => ../gohugo-theme-vedi
