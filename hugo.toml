@@ -8,7 +8,7 @@ copyright = '© 2025 Vince Varga'
 # mobile and 60 for desktop is roughly the sweet spot.
 #
 # NB: Final title of shareable pages will be this plus the
-#     title of the page. E.g. "Posts | Ed."
+#     title of the page. E.g. "Posts | Vince Varga"
 title = "Vince Varga"
 
 enableRobotsTXT = true
@@ -33,7 +33,7 @@ refLinksErrorLevel = 'WARNING'
   tagline = "Software Engineer"
   # SEO keywords. Used in 'meta name="keywords"' tag.
   # May be overridden by .Keywords or .Tags in front matter.
-  keywords = ['hugo', 'ed', 'hugo theme', 'minimal', 'responsive', 'clean']
+  keywords = ['hugo', 'flutter', 'rust', 'software engineer']
 
   # Whether to show "Built with vedi" in the sidebar footer (default: true)
   showSidebarFooter = false
@@ -128,21 +128,11 @@ refLinksErrorLevel = 'WARNING'
     name = 'About'
     pageRef = '/about'
     weight = 2
-  [[menus.main]]
-    identifier = 'flutter'
-    name = 'Flutter'
-    pageRef = '/flutter'
-    weight = 2
   # [[menus.main]]
   #   identifier = 'credits'
   #   name = 'Credits'
   #   pageRef = '/credits'
   #   weight = 3
-  [[menus.main]]
-    identifier = 'documentation'
-    name = 'Documentation'
-    pageRef = '/documentation'
-    weight = 4
 
   [[menus.main]]
     identifier = 'download'

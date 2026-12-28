@@ -17,10 +17,10 @@
   - Update `theme.toml`'s `min_version` from `0.121.0` to the actual Hugo requirement (`0.173.2`).
   - Remove stale leftovers such as the root Google site-verification file and outdated exampleSite author/module references.
   - Reconsider whether `schema.org/article.html` still needs the `semanticType = "contact"` special case now that the contact page is gone.
-- [ ] **Clean up site placeholder content and theme docs.**
-  - Move `content/documentation/` to the theme showcase; it is theme documentation living on the main blog.
-  - When removing or moving `content/flutter/index.md`, also remove its `/sample.pdf` static asset if it is no longer referenced.
-  - Review placeholder/test content and tags as part of the theme showcase work.
+- [x] **Clean up site placeholder content and theme docs.**
+  - Moved `content/documentation/` to the theme showcase; it was theme documentation living on the main blog.
+  - Moved the placeholder Flutter page and removed its `/sample.pdf` static asset.
+  - Moved placeholder/test posts and tags into the theme showcase and removed the now-unused menu entries.
 - [ ] **Tidy leftover configuration in `hugo.toml`.**
   - Remove stale comments such as “Think about adding search back in…” (search is active) and review leftover commented menu/feed entries.
   - Decide whether the `categories` taxonomy is wanted; it is still configured despite the comment saying it was removed.

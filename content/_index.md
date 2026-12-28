@@ -1,5 +1,5 @@
 ---
-title: "Ed."
+title: "Vince Varga"
 ---
 
 # Welcome 👋
