@@ -60,16 +60,6 @@ refLinksErrorLevel = 'WARNING'
 
   recentPostsSize = 5
 
-  [params.contact]
-    # Forms Backend URL, used in contacts form
-    formAction = 'https://submit-form.com/example'
-
-    # Contact form email subject
-    emailSubject = 'Contact form submission'
-
-    # Where should the user be redirected after successful form submit?
-    thanksUrl = '/thanks'
-
   # Site icons, relative to ./static
   [params.assets]
     # favicon.ico for legacy browsers
@@ -154,13 +144,6 @@ refLinksErrorLevel = 'WARNING'
     pageRef = '/documentation'
     weight = 4
 
-  # Think about adding contact back in...
-  # If not, do a proper clean up of contact?
-  # [[menus.main]]
-  #   identifier = 'contact'
-  #   name = 'Contact'
-  #   pageRef = '/contact'
-  #   weight = 6
   [[menus.main]]
     identifier = 'download'
     name = 'CV'
@@ -312,7 +295,6 @@ refLinksErrorLevel = 'WARNING'
 
 [module]
   [module.hugoVersion]
-    extended = true
     min = '0.173.2'
   [[module.imports]]
     # Use full path to theme's repository. This is replaced in go.mod for

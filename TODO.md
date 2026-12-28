@@ -1,6 +1,6 @@
 # TODO
 
-- [ ] **Remove the Sass dependency.** The blog's guiding principle is to stay as close to vanilla HTML, CSS, and JavaScript as possible, so let's remove Sass. Wherever a Sass feature is used, rewrite it in plain CSS. Be careful: removing Sass can break things in unexpected ways, and there may be various issues. This has not been researched yet, so consider the different approaches before choosing one.
+- [x] **Remove the Sass dependency.** The theme’s styles are plain CSS, bundled with the separate Chroma syntax stylesheet. No Sass compiler is needed anymore.
 - [x] **Upgrade the theme and blog to the latest versions of Hugo and Go.** (Hugo 0.173.2, Go 1.27.5)
 - [ ] **Make the theme independently deployable at `vedi.vincevarga.dev` as a Hugo theme showcase.**
   - Move over posts that are placeholders for testing the theme, such as graphs, docs, `about-theme` (with the previous developers' short bio), Rust and Flutter test posts, etc. This removes noise from the real blog and makes it clear what is actual content.

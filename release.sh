@@ -314,7 +314,6 @@ Commit message: $(git log -1 --format=%s "$sha")
 Theme: $THEME_MODULE $theme_version
 Toolchain: $(hugo version 2>/dev/null | head -n 1)
 $(go version 2>/dev/null)
-Dart Sass $(sass --version 2>/dev/null | head -n 1)
 
 $compare_note
 EOF
