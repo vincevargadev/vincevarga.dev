@@ -1,62 +1,27 @@
 ---
 title: About
-pageTitle: Hello!
+pageTitle: About
 semanticType: about
+math: true
 ---
 
-One of our most pressing and ever-evolving needs as scholars is to pass on our textual artifacts
-from one generation to another. The art of textual editing, among other practices, has helped many
-cultures to remember and interpret for centuries. Alas, that art is practiced and encouraged in its
-highest form by a dwindling number of scholars. In a digital environment the problem is compounded
-by the difficulties of the medium. While vast repositories and "e-publications" appear on the
-online scene yearly, very few manifest a textual scholar's disciplined attention to detail. In
-contrast, most textual scholars who have made the leap to a rigorous digital practice have focused
-on markup, relying on technical teams to deploy and maintain their work. This makes your average
-scholarly digital edition a very costly and therefore limited affair.
 
+Hey, I'm Vince, I'm a software engineer with over 10 years of experience.
 
-As we see it, a minimal edition is one that aims to reduce the size and complexity of the back and
-front end while flattening the learning curves for the user and the producer. Out of the box, the Ed
-theme can help you build a simple reading edition, or a traditional scholarly edition with footnotes
-and a bibliography, without breaking the bank. In our estimate, these are the two most immediately
-useful type of editions for editors and readers. An edition produced with Ed consists of static
-pages whose rate of decay is substantially lower than database-driven systems. As an added bonus,
-these static pages require less bandwidth. Our hope is that our approach can help beginners and
-veterans deploy beautiful editions with less effort, and that it can help us teach a 'full stack'
-{{< link src="https://github.com/susannalles/MinimalEditions/blob/master/README.md" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}in one academic semester{{< /link >}},
-while allowing us to care for our projects at less cost, and perhaps, just perhaps, to generate
-high-quality editions on github.io in large quantities based on the
-{{< link src="http://jonreeve.com/2015/09/introducing-git-lit/" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}git-lit{{< /link >}} model by Jonathan Reeve. We're coming
-for you, Kindle!
+Since December 2018, I've been building mobile apps with Flutter full-time. I started because it was the best way to ship for both Android and iOS. I stayed for Dart. It's simple, fast, and easy to reason about.
 
-## Sample Ed editions.
+I currently work at ClickUp and I'm working on their Flutter apps. Before that, I worked at an international retail company and a small smart home startup.
 
+Along the way, I've organized {{< link src="https://www.meetup.com/de-de/flutter-munich/" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}meetups in Munich{{< /link >}}, given {{< link src="https://github.com/vincevargadev/presentations_flutter_dart" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}talks{{< /link >}}, hosted a {{< link src="https://flutter101.dev/" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}podcast{{< /link >}}, and contributed to {{< link src="https://pub.dev/publishers/dartside.dev/packages" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}open source{{< /link >}}.
 
-- [Our sample site]({{< ref "/" >}}) is the first edition built with Ed.
+Before Flutter, I spent several years working across the stack: building web frontends with HTML, CSS, JavaScript, AngularJS, and Vue.js, writing backend services in Node.js, Java, Python, and SQL, and working on data pipelines with Cassandra, Kafka, and Storm. Having worked across so many layers of the stack helps me navigate whatever I'm building.
 
-## Current Features
+I studied Physics at the Budapest University of Technology and Economics. Along with physics, math, numerical methods, and algebra, we got hands-on with programming (C, C++, CUDA, C#, Java, MATLAB, IDL, \(\LaTeX\), and more). That's when I realized I actually really enjoyed programming. I taught myself web development, starting with the frontend, and eventually landed my first developer job.
 
-- Templates for narrative, drama and poetry
-- Responsive design for mobile phones, tablets and PCs
-- Relatively easy to learn and teach
-- Works well in high- or low- bandwidth scenarios
-- Easier for digital archives and libraries to preserve
-- Open source, open access
-- Unobtrusive footnotes
-- Metadata in OpenGraph to play nice with social media and search engines
-- Automatic table of content generation
-- Simple search functionality
+I'm currently learning Rust. It's fast, reliable, productive, and runs everywhere: backends, CLIs, embedded, even the browser. I especially enjoy the type system, and the community's focus on correctness and performance. I'm also exploring blockchain technologies and the ideas behind decentralized finance. On the side, I like tinkering with my dev setup: terminal workflows, the Helix editor, that sort of thing.
 
-- Contact form
-- Custom `robots.txt` (changes values based on environment)
-- RSS/Atom/Json Feeds Discovery
+I'm lucky to live in the Bavarian Forest with my beautiful wife and two precious toddlers. They're the best part of my life.
 
+When I find the time (which isn't often), I enjoy running, cooking, experimenting with the keto diet, and working in the garden. I speak Hungarian, English, and Spanish, and I'm working on my German.
 
-## Installing and using Ed
-
-To learn how to install and begin using Ed, please visit our
-[documentation page]({{< relref "/documentation" >}} "Visit the documentation").
-
----
-
-{{< mini-toc >}}
+If you'd like to connect, you can find me on {{< link src="https://linkedin.com/in/vincevargadev" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}LinkedIn{{< /link >}}, {{< link src="https://x.com/vincevargadev" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}X{{< /link >}}, {{< link src="https://farcaster.xyz/vincevargadev" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}Farcaster{{< /link >}}, or {{< link src="https://github.com/vincevargadev" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}GitHub{{< /link >}}. Feel free to reach out or follow along.

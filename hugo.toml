@@ -22,22 +22,21 @@ refLinksErrorLevel = 'WARNING'
   env = 'production'
 
   # Site description. Used in meta description
-  description = "Hi, I'm Vince Varga. Build Flutter mobile apps by day. Tinker with Rust and crypto by night. All day."
+  description = "Hi, I'm Vince Varga, software engineer. Currently building Flutter mobile apps and tinkering with Rust."
 
   sidebarImage = "/profile.jpeg"
   mastheadTitleImage = "/profile.jpeg"
   mastheadTitle = "vincevarga.dev"
 
   sidebarIntro = "Hi, I'm Vince Varga."
-  sidebarTagline = "Build Flutter mobile apps by day. Tinker with Rust and crypto by night. All day."
+  sidebarTagline = "Software Engineer based in Germany. Building mobile apps with Flutter professionally and tinkering with Rust for fun."
   tagline = "Software Engineer"
   # SEO keywords. Used in 'meta name="keywords"' tag.
   # May be overridden by .Keywords or .Tags in front matter.
   keywords = ['hugo', 'ed', 'hugo theme', 'minimal', 'responsive', 'clean']
 
-  # Custom footer text on left sidebar. Use HTMl if needed.
-  # "&copy;" and "{year}" will be replaced by © and the current year.
-  footer = 'Built with <a href="https://github.com/vincevargadev/gohugo-theme-vedi" target="_blank" rel="noopener noreferrer">vedi</a>. Distributed under an MIT license.'
+  # Whether to show "Built with vedi" in the sidebar footer (default: true)
+  showSidebarFooter = false
 
   # Colour scheme. Options: red, orange, magenta, cyan, blue, brown
   colorScheme = 'red'
@@ -101,12 +100,12 @@ refLinksErrorLevel = 'WARNING'
     location = 'Munich, Germany'
 
   [params.social]
-    # Array of Facebook Page Admin IDs for Domain Insights
-    facebookAdminIds = []
-    # Facebook Page ID
-    facebookId = ''
-    # Twitter username for the website
-    twitter = 'vincevargadev'
+    x = 'https://x.com/vincevargadev'
+    farcaster = 'https://farcaster.xyz/vincevargadev'
+    linkedin = 'https://linkedin.com/in/vincevargadev'
+    github = 'https://github.com/vincevargadev'
+    email = 'vince@vincevarga.dev'
+    
 
   # Configure search engine
   [params.search]
@@ -144,23 +143,17 @@ refLinksErrorLevel = 'WARNING'
     name = 'Flutter'
     pageRef = '/flutter'
     weight = 2
-  [[menus.main]]
-    identifier = 'credits'
-    name = 'Credits'
-    pageRef = '/credits'
-    weight = 3
+  # [[menus.main]]
+  #   identifier = 'credits'
+  #   name = 'Credits'
+  #   pageRef = '/credits'
+  #   weight = 3
   [[menus.main]]
     identifier = 'documentation'
     name = 'Documentation'
     pageRef = '/documentation'
     weight = 4
-  # Think about adding search back in...
-  # If not, do a proper clean up of search?
-  # [[menus.main]]
-  #   identifier = 'search'
-  #   name = 'Search'
-  #   pageRef = '/search'
-  #   weight = 5
+
   # Think about adding contact back in...
   # If not, do a proper clean up of contact?
   # [[menus.main]]
@@ -170,15 +163,22 @@ refLinksErrorLevel = 'WARNING'
   #   weight = 6
   [[menus.main]]
     identifier = 'download'
-    name = 'Download Example PDF'
-    url = '/sample.pdf'
-    weight = 7
+    name = 'CV'
+    url = '/vince-varga-cv.pdf'
+    weight = 5
+  # Think about adding search back in...
+  # If not, do a proper clean up of search?
   [[menus.main]]
-    identifier = 'github'
-    name = 'GitHub Project'
-    url = 'https://github.com/vincevargadev/gohugo-theme-vedi/'
-    weight = 20
-    params = {external = true}
+    identifier = 'search'
+    name = 'Search'
+    pageRef = '/search'
+    weight = 7
+  # [[menus.main]]
+  #   identifier = 'github'
+  #   name = 'GitHub Project'
+  #   url = 'https://github.com/vincevargadev/gohugo-theme-vedi/'
+  #   weight = 20
+  #   params = {external = true}
 
   [[menus.feeds]]
     identifier = 'rss'
