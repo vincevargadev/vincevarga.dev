@@ -58,7 +58,8 @@ refLinksErrorLevel = 'WARNING'
   # RSS/Atom feed size
   feedSize = 25
 
-  recentPostsSize = 5
+  # Number of posts shown in Latest publications lists
+  recentPostsSize = 15
 
   # Site icons, relative to ./static
   [params.assets]
