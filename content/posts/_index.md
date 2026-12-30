@@ -1,5 +1,5 @@
 ---
-title: "Blog Posts"
+title: "Posts"
 description: "Technical articles and tutorials"
 ---
 
