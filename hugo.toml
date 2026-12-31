@@ -38,6 +38,9 @@ refLinksErrorLevel = 'WARNING'
   # Whether to show "Built with vedi" in the sidebar footer (default: true)
   showSidebarFooter = false
 
+  # Hide the System / Light / Dark selector and follow the OS color scheme
+  showColorSchemeToggle = false
+
   # Colour scheme. Options: red, orange, magenta, cyan, blue, brown
   colorScheme = 'red'
 
