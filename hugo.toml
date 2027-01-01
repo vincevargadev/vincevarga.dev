@@ -29,13 +29,13 @@ refLinksErrorLevel = 'WARNING'
 
   sidebarIntro = "Hi, I'm Vince Varga."
   sidebarTagline = "Software Engineer based in Germany. Building mobile apps with Flutter professionally and tinkering with Rust for fun."
-  tagline = "Software Engineer"
+  tagline = "Vince Varga, Software Engineer"
   # SEO keywords. Used in 'meta name="keywords"' tag.
   # May be overridden by .Keywords or .Tags in front matter.
   keywords = ['hugo', 'flutter', 'rust', 'software engineer']
 
-  # Whether to show "Built with vedi" in the sidebar footer (default: true)
-  showSidebarFooter = false
+  # Show "Built with vedi" in the sidebar footer (default: true)
+  showSidebarFooter = true
 
   # Hide the System / Light / Dark selector and follow the OS color scheme
   showColorSchemeToggle = false
@@ -64,6 +64,7 @@ refLinksErrorLevel = 'WARNING'
   # one source image under assets/.
   [params.assets]
     sourceImage = '/img/profile.jpeg'
+    perPageShareImages = true
     disable_fingerprinting = false
 
   [params.seo]
@@ -146,16 +147,16 @@ refLinksErrorLevel = 'WARNING'
     name = 'RSS'
     url = '/rss.xml'
     weight = 1
-  # [[menus.feeds]]
-  #   identifier = 'atom'
-  #   name = 'Atom'
-  #   url = '/atom.xml'
-  #   weight = 2
-  # [[menus.feeds]]
-  #   identifier = 'json'
-  #   name = 'Json Feed'
-  #   url = '/feed.json'
-  #   weight = 3
+  [[menus.feeds]]
+    identifier = 'atom'
+    name = 'Atom'
+    url = '/atom.xml'
+    weight = 2
+  [[menus.feeds]]
+    identifier = 'json'
+    name = 'JSON Feed'
+    url = '/feed.json'
+    weight = 3
 
 [pagination]
   pagerSize = 10

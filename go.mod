@@ -2,7 +2,7 @@ module github.com/vincevargadev/vincevarga.dev
 
 go 1.27.5
 
-require github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20270101164845-d887efad80bf
+require github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20270101191647-90e6ad9c8828
 
 // For local theme development, uncomment the replace below.
 // Building against the local checkout is the best way to iterate on theme
