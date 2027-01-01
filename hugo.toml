@@ -1,7 +1,7 @@
 baseURL = 'https://vincevarga.dev'
 
 # A "copyright"-line to be added to RSS/Atom files and the footer.
-copyright = '© 2025 Vince Varga'
+copyright = '© {year} Vince Varga'
 
 # Keep title short to prevent overflow.
 # There’s no official guidance on this, but 40 characters for
@@ -24,8 +24,7 @@ refLinksErrorLevel = 'WARNING'
   # Site description. Used in meta description
   description = "Hi, I'm Vince Varga, software engineer. Currently building Flutter mobile apps and tinkering with Rust."
 
-  sidebarImage = "/profile.jpeg"
-  mastheadTitleImage = "/profile.jpeg"
+  mastheadTitleImage = true
   mastheadTitle = "vincevarga.dev"
 
   sidebarIntro = "Hi, I'm Vince Varga."
@@ -40,9 +39,6 @@ refLinksErrorLevel = 'WARNING'
 
   # Hide the System / Light / Dark selector and follow the OS color scheme
   showColorSchemeToggle = false
-
-  # Colour scheme. Options: red, orange, magenta, cyan, blue, brown
-  colorScheme = 'red'
 
   # Sections to be displayed in:
   # - main page
@@ -64,19 +60,10 @@ refLinksErrorLevel = 'WARNING'
   # Number of posts shown in the Latest posts list
   recentPostsSize = 15
 
-  # Site icons, relative to ./static
+  # Generate the sidebar, masthead image, icons, logo, and share card from
+  # one source image under assets/.
   [params.assets]
-    # favicon.ico for legacy browsers
-    favicon = ''
-
-    # A single SVG icon with a light/dark version for modern browsers
-    svgicon = ''
-
-    # 180×180 PNG image for Apple devices
-    apple_touch_icon = ''
-
-    # Logo image, relative to ./assets
-    logo = '/img/open-graph-logo.png'
+    sourceImage = '/img/profile.jpeg'
     disable_fingerprinting = false
 
   [params.seo]
@@ -84,7 +71,6 @@ refLinksErrorLevel = 'WARNING'
     # The site.Title  will be used if empty.
     publisher = 'Vince Varga'
 
-  showAuthor = true
   [params.author]
     name = 'Vince Varga'
     email = 'vince@vincevarga.dev'
@@ -143,8 +129,6 @@ refLinksErrorLevel = 'WARNING'
     name = 'CV'
     url = '/vince-varga-cv.pdf'
     weight = 5
-  # Think about adding search back in...
-  # If not, do a proper clean up of search?
   [[menus.main]]
     identifier = 'search'
     name = 'Search'
@@ -301,14 +285,3 @@ refLinksErrorLevel = 'WARNING'
   [minify.tdewolff]
     [minify.tdewolff.html]
       keepQuotes = true
-
-[build]
-  # This is used to dump and array of the class attributes, id attributes,
-  # and tags of every HTML element within your published site.
-  # This datd can be used as a source when removing unused CSS from site.
-  # For more see: https://gohugo.io/hugo-pipes/postprocess/#css-purging-with-postcss
-  [build.buildStats]
-    disableClasses = false
-    disableIDs = false
-    disableTags = false
-    enable = true

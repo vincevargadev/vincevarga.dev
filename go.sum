@@ -12,3 +12,5 @@ github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20261231151005-071808d3ca85 h1
 github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20261231151005-071808d3ca85/go.mod h1:7V9iGRdULiFAdTOlDTBm4WybMPSkPbdrubTls6gaptY=
 github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20261231210954-63b965ef111e h1:xZ2PIhwXTq6PO5GYfl7R68TApSdtFGHsAB1fY7i2oN4=
 github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20261231210954-63b965ef111e/go.mod h1:7V9iGRdULiFAdTOlDTBm4WybMPSkPbdrubTls6gaptY=
+github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20270101164845-d887efad80bf h1:HWeEmBKct9EJtqZXpzT79+nv3vRIQGPGu8mAcvM47xU=
+github.com/vincevargadev/gohugo-theme-vedi v0.0.0-20270101164845-d887efad80bf/go.mod h1:7V9iGRdULiFAdTOlDTBm4WybMPSkPbdrubTls6gaptY=

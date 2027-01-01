@@ -48,7 +48,7 @@ Hugo version: {{ site.Hugo.Version }}
 
 /* THANKS */
 Hugo: The world’s fastest framework for building websites https://gohugo.io/
-Ed theme: A Hugo theme for minimal editions https://gohugo-theme-ed.netlify.app/credits/
+vedi theme: A Hugo theme for software developers https://github.com/vincevargadev/gohugo-theme-vedi
 Caddy: The ultimate server makes your sites more secure, more reliable, and more scalable than any other solution https://caddyserver.com/
 Helix: A post-modern text editor https://helix-editor.com/
 
